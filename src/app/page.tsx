@@ -42,7 +42,7 @@ export default function WebAgency2Page() {
         />
         <HeroSplitDoubleCarousel
           title="We Build Digital Experiences"
-          description="Transform your brand with cutting-edge web design and development. We craft stunning websites focused on increasing lead generation and boosting online revenue."
+          description="We build high-converting websites designed to turn visitors into loyal customers."
           tag="Award-Winning Agency"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
